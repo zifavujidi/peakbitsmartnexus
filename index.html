@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Peakbit Smart Nexus | Programmatic Technology & Immersive Interaction Studio</title>
+  <meta name="description" content="Peakbit Smart Nexus is a research-driven product studio building minimalist, privacy-first digital experiences. We craft iOS applications and interactive software for the European and US markets.">
+  <meta name="keywords" content="Peakbit Smart Nexus, peakbitsmartnexus, programmatic technology, immersive interaction, privacy first, iOS apps, mobile development, Cambridge UK, minimalist design, local-first software">
+  <meta name="author" content="Peakbit Smart Nexus">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0a0e1a">
+  <link rel="canonical" href="https://peakbitsmartnexus.com/">
+  <link rel="alternate" hreflang="en" href="https://peakbitsmartnexus.com/">
+  <link rel="alternate" hreflang="x-default" href="https://peakbitsmartnexus.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Peakbit Smart Nexus">
+  <meta property="og:title" content="Peakbit Smart Nexus | Privacy-First Digital Studio">
+  <meta property="og:description" content="A research-driven product studio building minimalist, privacy-first digital experiences for the European and US markets.">
+  <meta property="og:url" content="https://peakbitsmartnexus.com/">
+  <meta property="og:image" content="https://peakbitsmartnexus.com/images/hero-bg.png">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Peakbit Smart Nexus | Privacy-First Digital Studio">
+  <meta name="twitter:description" content="Research-driven product studio crafting minimalist, privacy-first digital experiences.">
+  <meta name="twitter:image" content="https://peakbitsmartnexus.com/images/hero-bg.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="apple-touch-icon" href="images/favicon.svg">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Peakbit Smart Nexus",
+    "url": "https://peakbitsmartnexus.com",
+    "logo": "https://peakbitsmartnexus.com/images/logo.svg",
+    "email": "contact@peakbitsmartnexus.com",
+    "description": "A research-driven product studio building minimalist, privacy-first digital experiences.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "St John's Innovation Centre",
+      "addressLocality": "Cambridge",
+      "addressCountry": "GB"
+    },
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+  <!-- Page loader -->
+  <div class="page-loader" aria-hidden="true">
+    <img class="logo-loader" src="images/logo.svg" alt="Peakbit Smart Nexus">
+    <div class="page-loader-text">Initialising Studio</div>
+  </div>
+
+  <!-- Cursor glow effect (desktop) -->
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <nav class="nav" role="navigation" aria-label="Primary">
+        <a class="nav-logo" href="index.html" aria-label="Peakbit Smart Nexus home">
+          <img src="images/logo.svg" alt="Peakbit Smart Nexus">
+        </a>
+        <ul class="nav-list" role="menubar">
+          <li role="none"><a class="nav-link" href="index.html" role="menuitem">Home</a></li>
+          <li role="none"><a class="nav-link" href="services.html" role="menuitem">Services</a></li>
+          <li role="none"><a class="nav-link" href="advantages.html" role="menuitem">Advantages</a></li>
+          <li role="none"><a class="nav-link" href="updates.html" role="menuitem">Updates</a></li>
+          <li role="none"><a class="nav-link" href="contact.html" role="menuitem">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn btn-ghost btn-sm" href="contact.html">Start a Project</a>
+          <a class="btn btn-primary btn-sm" href="services.html">Explore
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="advantages.html">Advantages</a>
+    <a href="updates.html">Updates</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy-policy.html">Privacy Policy</a>
+  </div>
+
+  <main id="main">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="images/hero-bg.png" alt="" loading="eager" width="1920" height="1080">
+      </div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-3" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-pretitle">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 10v6m11-11h-6M7 12H1"/></svg>
+            Research Studio &middot; Cambridge, UK
+          </div>
+
+          <h1 class="hero-title">Minimalist Technology. <span class="gradient-text">Privacy-First</span> Experiences.</h1>
+
+          <p class="hero-subtitle">Peakbit Smart Nexus is a research-driven product studio crafting programmatic, immersive, and beautifully restrained digital products for the European and US markets.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="services.html">
+              Discover Our Work
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a class="btn btn-secondary btn-lg" href="contact.html">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+              Get in Touch
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-value"><span data-counter="48" data-duration="2200">0</span><span class="stat-suffix">+</span></div>
+              <div class="hero-stat-label">Projects Shipped</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value"><span data-counter="12" data-duration="1800">0</span><span class="stat-suffix">M+</span></div>
+              <div class="hero-stat-label">Active Users</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value"><span data-counter="100" data-duration="2000">0</span><span class="stat-suffix">%</span></div>
+              <div class="hero-stat-label">Local-First Apps</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value"><span data-counter="7" data-duration="1500">0</span><span class="stat-suffix">+</span></div>
+              <div class="hero-stat-label">Years Research</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero-scroll" href="#features" aria-label="Scroll to features">
+        <span>Scroll</span>
+        <div class="hero-scroll-line" aria-hidden="true"></div>
+      </a>
+    </section>
+
+    <!-- TRUST BAND -->
+    <section class="trust-band" aria-label="Trusted by">
+      <div class="container">
+        <div class="trust-band-inner">
+          <div class="trust-band-label">Engineered for &mdash;</div>
+          <div class="trust-logos">
+            <span class="trust-logo">App&nbsp;Store</span>
+            <span class="trust-logo">Google&nbsp;Play</span>
+            <span class="trust-logo">EU&nbsp;GDPR</span>
+            <span class="trust-logo">CCPA</span>
+            <span class="trust-logo">COPPA</span>
+            <span class="trust-logo">ISO&nbsp;27001</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Core Capabilities</span>
+          <h2 class="section-title">Crafted for those who value <span class="gradient-text">substance over noise</span>.</h2>
+          <p class="section-desc">Our studio sits at the intersection of programmatic generation, immersive interaction design, and privacy-respecting software engineering &mdash; building tools that feel inevitable from the first tap.</p>
+        </div>
+
+        <div class="features-grid stagger-children">
+          <div class="feature-card tilt-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Programmatic Generation</h3>
+            <p>Algorithmic systems that produce infinite, organic variations &mdash; moving beyond static templates to deliver experiences that feel alive and personal.</p>
+            <a class="feature-link" href="services.html">Explore technology
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="feature-card tilt-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Privacy by Design</h3>
+            <p>Every product is engineered from the ground up to keep data on the device. No behavioural tracking, no cloud storage of personal records, no compromises.</p>
+            <a class="feature-link" href="advantages.html">Our privacy pledge
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="feature-card tilt-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="10.5" r="2.5"/><circle cx="8.5" cy="7.5" r="2.5"/><circle cx="6.5" cy="12.5" r="2.5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 011.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+            </div>
+            <h3>Immersive Visuals</h3>
+            <p>Interfaces that respect the eye and the mind. We compose motion, depth, and typography into experiences that create genuine emotional resonance.</p>
+            <a class="feature-link" href="services.html">Design philosophy
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="feature-card tilt-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h2l2-6 4 12 4-9 4 6 4-3h0"/></svg>
+            </div>
+            <h3>Programmatic Audio</h3>
+            <p>Synthesised soundscapes and reactive audio engines designed for focus, calm, and creative flow &mdash; generated in real time on the user's device.</p>
+            <a class="feature-link" href="services.html">Audio research
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="feature-card tilt-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/></svg>
+            </div>
+            <h3>Native Performance</h3>
+            <p>Engineered close to the silicon. We build with platform-native APIs to deliver sustained 60&nbsp;fps interactions, instant launches, and battery-respectful background work.</p>
+            <a class="feature-link" href="services.html">Engineering depth
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+
+          <div class="feature-card tilt-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Launch Velocity</h3>
+            <p>A studio model designed for speed without compromise. We move from research insight to App Store release in measured weeks, not bureaucratic quarters.</p>
+            <a class="feature-link" href="contact.html">Start a project
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPLIT: ABOUT -->
+    <section class="section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="split">
+          <div class="split-visual reveal-left">
+            <img src="images/about-visual.png" alt="Visualisation of Peakbit Smart Nexus studio philosophy" width="1000" height="1000" loading="lazy">
+            <div class="split-visual-deco" aria-hidden="true"></div>
+          </div>
+          <div class="split-content reveal-right">
+            <span class="section-eyebrow">The Studio</span>
+            <h2>A small, focused team obsessed with the <span class="gradient-text">details others overlook</span>.</h2>
+            <p>Peakbit Smart Nexus is an independent product studio headquartered at the St John's Innovation Centre in Cambridge. Our team brings together decades of combined experience in programmatic audio synthesis, visual interaction design, privacy-respecting engineering, and product innovation.</p>
+            <p>We believe software should disappear into the moment &mdash; becoming a quiet, reliable companion rather than a constant interruption. That belief drives every interface we design, every algorithm we tune, and every line of code we ship.</p>
+            <ul class="split-list">
+              <li>Programmatic generation research since 2018</li>
+              <li>100% local-first data architecture</li>
+              <li>End-to-end native iOS &amp; Android engineering</li>
+              <li>Active in EU, UK, and US app markets</li>
+              <li>Independent, self-funded, no outside investors</li>
+            </ul>
+            <a class="btn btn-primary" href="advantages.html">
+              Meet the team
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APP SHOWCASE -->
+    <section class="section" id="showcase">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Application Matrix</span>
+          <h2 class="section-title">A growing portfolio of <span class="gradient-text">local-first</span> tools.</h2>
+          <p class="section-desc">Six distinct applications across lifestyle, productivity, and personal knowledge &mdash; each architected around the same privacy-respecting, locally-stored philosophy.</p>
+        </div>
+
+        <div class="app-showcase stagger-children">
+          <article class="app-card">
+            <div class="app-card-body">
+              <div class="app-card-cat">Lifestyle &middot; iOS</div>
+              <h3>Verdant &mdash; Garden Care Log</h3>
+              <p>A serene companion for tracking plant care cycles, watering schedules, and seasonal observations. All records stay on your device.</p>
+              <div class="app-card-tags">
+                <span class="app-tag">local-first</span>
+                <span class="app-tag">sensors</span>
+                <span class="app-tag">reminders</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div class="app-card-body">
+              <div class="app-card-cat">Travel &middot; iOS &middot; Android</div>
+              <h3>Odyssey &mdash; Road Trip Cost</h3>
+              <p>Calculate fuel, lodging, and food budgets across multi-stop journeys with offline maps and zero account requirements.</p>
+              <div class="app-card-tags">
+                <span class="app-tag">offline-maps</span>
+                <span class="app-tag">currency</span>
+                <span class="app-tag">export</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div class="app-card-body">
+              <div class="app-card-cat">Productivity &middot; iOS &middot; macOS</div>
+              <h3>Marginalia &mdash; Long-Form Editor</h3>
+              <p>A focused, distraction-free manuscript editor for novelists and essayists. Chapter segmentation, version snapshots, and pure local Markdown.</p>
+              <div class="app-card-tags">
+                <span class="app-tag">markdown</span>
+                <span class="app-tag">snapshots</span>
+                <span class="app-tag">export</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div class="app-card-body">
+              <div class="app-card-cat">Productivity &middot; iOS</div>
+              <h3>Cadence &mdash; Personal SOP Engine</h3>
+              <p>Build, refine, and execute your personal operating procedures. Templated workflows, smart checklists, and habit scaffolding.</p>
+              <div class="app-card-tags">
+                <span class="app-tag">templates</span>
+                <span class="app-tag">habits</span>
+                <span class="app-tag">analytics</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div class="app-card-body">
+              <div class="app-card-cat">Lifestyle &middot; iOS</div>
+              <h3>Atelier &mdash; Wardrobe Ledger</h3>
+              <p>An elegant seasonal inventory for your clothing. Catalogue pieces, plan rotations, and respect the lifespan of what you own.</p>
+              <div class="app-card-tags">
+                <span class="app-tag">catalog</span>
+                <span class="app-tag">rotation</span>
+                <span class="app-tag">privacy</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="app-card">
+            <div class="app-card-body">
+              <div class="app-card-cat">Productivity &middot; iOS &middot; Android</div>
+              <h3>Horizon &mdash; Multi Countdown</h3>
+              <p>Track meaningful horizons across work, life, and learning &mdash; with calm visualisation, nested projects, and time-zone aware alerts.</p>
+              <div class="app-card-tags">
+                <span class="app-tag">nested</span>
+                <span class="app-tag">alerts</span>
+                <span class="app-tag">widgets</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS BAND -->
+    <section class="section">
+      <div class="container">
+        <div class="stats-band reveal">
+          <div class="stat-item">
+            <span class="stat-value"><span data-counter="48">0</span><span class="stat-suffix">+</span></span>
+            <span class="stat-label">Apps &amp; tools shipped</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value"><span data-counter="12">0</span><span class="stat-suffix">M</span></span>
+            <span class="stat-label">Devices in active use</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value"><span data-counter="99.97" data-decimals="2" data-duration="2200">0</span><span class="stat-suffix">%</span></span>
+            <span class="stat-label">Crash-free sessions</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value"><span data-counter="4.8" data-decimals="1" data-duration="1800">0</span><span class="stat-suffix">/5</span></span>
+            <span class="stat-label">Average store rating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section class="section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header text-center mx-auto reveal" style="text-align:center;">
+          <span class="section-eyebrow">Toolchain</span>
+          <h2 class="section-title">Built on a modern, <span class="gradient-text">deliberate</span> stack.</h2>
+          <p class="section-desc mx-auto" style="margin-left:auto;margin-right:auto;">Every framework and language chosen for its longevity, performance, and alignment with our privacy principles.</p>
+        </div>
+
+        <div class="tech-grid stagger-children">
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <div class="tech-tile-name">Swift / SwiftUI</div>
+          </div>
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
+            <div class="tech-tile-name">Kotlin / Compose</div>
+          </div>
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg></div>
+            <div class="tech-tile-name">Rust / WASM</div>
+          </div>
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div>
+            <div class="tech-tile-name">TypeScript</div>
+          </div>
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/></svg></div>
+            <div class="tech-tile-name">WebGL / Metal</div>
+          </div>
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <div class="tech-tile-name">TensorFlow Lite</div>
+          </div>
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <div class="tech-tile-name">AudioKit</div>
+          </div>
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></div>
+            <div class="tech-tile-name">Core ML</div>
+          </div>
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div class="tech-tile-name">Privacy-First</div>
+          </div>
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div>
+            <div class="tech-tile-name">Real-time</div>
+          </div>
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg></div>
+            <div class="tech-tile-name">3D / Spatial</div>
+          </div>
+          <div class="tech-tile">
+            <div class="tech-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <div class="tech-tile-name">Edge Compute</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header text-center mx-auto reveal" style="text-align:center;">
+          <span class="section-eyebrow">Workflow</span>
+          <h2 class="section-title">From research insight to <span class="gradient-text">store release</span>.</h2>
+          <p class="section-desc mx-auto" style="margin-left:auto;margin-right:auto;">Our four-stage delivery rhythm is tuned for shipping, not for theatre.</p>
+        </div>
+
+        <div class="process-grid stagger-children">
+          <div class="process-step">
+            <div class="process-num">01</div>
+            <h4>Discover</h4>
+            <p>Field research, domain immersion, and design fiction to map the problem space and surface unmet needs.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-num">02</div>
+            <h4>Prototype</h4>
+            <p>High-fidelity prototypes that test the core mechanics, motion language, and information architecture in days, not months.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-num">03</div>
+            <h4>Engineer</h4>
+            <p>Native implementation, performance tuning, and end-to-end QA across the full matrix of supported devices.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-num">04</div>
+            <h4>Iterate</h4>
+            <p>Continuous release cadence, instrumented telemetry (where opt-in), and user-driven refinement over the product lifetime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="footer-cta">
+      <div class="container">
+        <div class="reveal">
+          <span class="badge badge-purple mb-3">Ready to begin</span>
+          <h2 class="footer-cta-title">Have an idea that respects <span class="gradient-text">its users</span>?</h2>
+          <p class="footer-cta-subtitle">We partner with a small number of founders and product teams each year. Tell us about your project and we will respond within 24 hours.</p>
+          <a class="btn btn-primary btn-lg" href="contact.html">
+            Start the conversation
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="Peakbit Smart Nexus" width="220" height="55">
+          <p>An independent product studio engineering minimalist, privacy-first software from Cambridge, United Kingdom.</p>
+          <div class="footer-social" aria-label="Social links">
+            <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85 0 1.34-.01 2.42-.01 2.75 0 .27.18.58.69.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg></a>
+            <a href="#" aria-label="Twitter / X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 01-1.93.07 4.28 4.28 0 004 2.98 8.521 8.521 0 01-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="advantages.html">Advantages</a></li>
+            <li><a href="updates.html">Updates</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Capabilities</h4>
+          <ul>
+            <li><a href="services.html#research">Programmatic Generation</a></li>
+            <li><a href="services.html#audio">Audio Synthesis</a></li>
+            <li><a href="services.html#interaction">Immersive Interaction</a></li>
+            <li><a href="services.html#privacy">Privacy Engineering</a></li>
+            <li><a href="services.html#apps">iOS &amp; Android Apps</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="updates.html">News &amp; Releases</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="app-ads.txt">app-ads.txt</a></li>
+            <li><a href="sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span id="year">2026</span> Peakbit Smart Nexus. All rights reserved. St John's Innovation Centre, Cambridge, United Kingdom.</div>
+        <div class="footer-bottom-links">
+          <a href="privacy-policy.html">Privacy</a>
+          <a href="terms-of-service.html">Terms</a>
+          <a href="contact.html">Contact</a>
+          <a href="mailto:contact@peakbitsmartnexus.com">contact@peakbitsmartnexus.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>
