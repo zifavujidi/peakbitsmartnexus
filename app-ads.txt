@@ -1,1 +1,2 @@
-
+# admob
+google.com, pub-1652045542014063, DIRECT, f08c47fec0942fa0
